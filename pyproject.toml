@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yt-resource-map"
+version = "0.1.0"
+description = "Every link, repo, paper, book, sponsor and chapter in YouTube descriptions, grouped, with what is new since the last run."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+authors = [{ name = "Finn" }]
+keywords = ["youtube", "links", "description", "scraper", "agent-skill", "affiliate", "sponsor"]
+
+[project.optional-dependencies]
+apify = ["apify-client>=2.0,<4"]
+
+[project.scripts]
+yt-resource-map = "yt_resource_map.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Codespaceapi/youtube-resource-map"
+
+[tool.setuptools]
+packages = ["yt_resource_map"]
